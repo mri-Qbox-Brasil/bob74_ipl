@@ -1,4 +1,4 @@
-# Corrija buracos e personalize o mapa (Atualizado para A Safehouse in the Hills)
+# Corrije buracos e personalise o mapa (Atualizado para A Safehouse in the Hills)
 
 O objetivo deste script é corrigir os buracos no mapa carregando zonas que não são carregadas por padrão. Adicionei muitos locais para carregar, com base no [script do Mikeeh](https://forum.fivem.net/t/release-load-unloaded-ipls/5911). Se você só quiser corrigir os buracos no mapa, use este recurso como está.
 
@@ -30,6 +30,22 @@ Este recurso foi completamente reescrito do zero desde a v2.0. Você pode person
 (DD/MM/AAAA)
 
 ---
+04/10/2026 - 2.7.1
+- Add streaming files for Enhanced
+- Fix two syntax issues/typos
+
+23/07/2026 - 2.7.0
+- Added "The Kortz Center Heist" support
+- Revert asset refinement
+
+04/07/2026 - 2.6.1
+- Added missing aircraft carrier distance lights
+- Added missing mansions distance lights
+- Fixed mansions missing LODs
+- Fixed default tree model with weird hole
+- Refined assets with Alchemist
+- Removed broken collision
+
 20/12/2025 - 2.6.0
 - Adicionado suporte a "Um Refúgio nas Colinas"
 - Corrigidos erros de digitação nos arquivos de "The Contract"
